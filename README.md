@@ -2,15 +2,16 @@
 
 Front-End Engineer with 8+ years of experience building scalable enterprise applications in fintech and banking domains.
 
-Specialized in Angular, TypeScript, RxJS, and performance-focused UI architecture. Experienced in developing complex data-driven applications, reusable component libraries, and high-performance trading platforms.
+Specialized in Angular, React,  TypeScript, RxJS, and performance-focused UI architecture. Experienced in developing complex data-driven applications, reusable component libraries, and high-performance trading platforms.
 
 Currently expanding into:
 - Node.js & Express backend development
-- AWS Cloud fundamentals
+- AI AZure Cloud fundamentals
 - System Design & Full-Stack Architecture
+- Python
 
 ## 🛠 Tech Stack
-Angular • TypeScript • JavaScript • RxJS • NgRx • React • Node.js • Express • SQL Server • Cypress • Jest • Git • Jenkins • AWS
+Angular •  React • TypeScript • JavaScript • Python •RxJS • NgRx • React • Node.js • Express • SQL Server • Cypress • Jest • Git • Jenkins • Azure
 
 
 ## 🏆 GitHub Trophies
