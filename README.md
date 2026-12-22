@@ -11,7 +11,7 @@ Currently expanding into:
 - Python
 
 ## 🛠 Tech Stack
-Angular •  React • TypeScript • JavaScript • Python •RxJS • NgRx • React • Node.js • Express • SQL Server • Cypress • Jest • Git • Jenkins • Azure
+Angular •  React • TypeScript • JavaScript • Python •RxJS • NgRx • React • Node.js • Express • SQL Server • .NET • Cypress • Jest • Git • Jenkins • Azure
 
 
 ## 🏆 GitHub Trophies
